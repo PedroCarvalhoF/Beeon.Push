@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+data/
+*.db*
+vapid.json
+*.user
+.env
+publish/

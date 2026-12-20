@@ -1,0 +1,71 @@
+:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#202125;background:#f6f6f5;--muted:#60656d;--line:#e6e6e3;--sun:#fbb517;--ink:#1b1c20}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,p,ol{margin:0}
+button,input{font:inherit;border:0;border-radius:12px;padding:0 20px;min-height:48px;width:100%}
+button{background:var(--sun);color:#211e17;cursor:pointer;font-weight:650;font-size:15px;transition:filter .15s,transform .15s}
+button:hover{filter:brightness(.96)}
+button:active{transform:scale(.99)}
+button:disabled{opacity:.5;cursor:wait}
+:focus-visible{outline:3px solid #226bb3;outline-offset:3px}
+p{line-height:1.55;color:var(--muted);font-size:15px}
+.wrap{width:min(100% - 40px,990px);margin:auto}
+header{background:var(--ink);color:#fdf6ed}
+.nav,.brand,.network,.intro,.head,.line,.ghost,.link,.meta{display:flex;align-items:center}
+.nav,.head,.intro,.meta{justify-content:space-between}
+.nav{height:76px}
+.brand{font-size:17px;font-weight:500;gap:14px}
+.brand span{font-size:33px;font-weight:800;letter-spacing:-1.9px}
+.brand b{color:var(--sun)}
+.brand i{height:21px;width:1px;background:#ffffff40}
+.network{font-size:13px;gap:8px;color:#ebebe9}
+.network:before{content:"";width:8px;height:8px;border-radius:50%;background:#ffc445}
+.network.on:before{background:#64d6a5}
+.intro{margin:44px 0 27px;gap:12px}
+h1{font-size:clamp(26px,4vw,34px);letter-spacing:-1.2px;line-height:1.15;margin-bottom:9px}
+h2{font-size:19px;letter-spacing:-.55px}
+h3{font-size:16px;letter-spacing:-.2px}
+svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ghost,.link{width:auto;min-height:40px;gap:7px;font-size:14px;white-space:nowrap}
+.ghost{border:1px solid #dcdcd8;background:white;padding:0 15px}
+.ghost svg,.link svg{width:16px;height:16px}
+.link{background:none;padding:0;color:#525863;font-weight:600}
+.link:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:minmax(330px,1fr) 1.15fr;gap:22px;margin-bottom:40px}
+.tests{display:flex;flex-direction:column;gap:18px}
+section,form{padding:25px 26px;border-radius:20px;background:white;border:1px solid var(--line)}
+.glyph{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#fff3d3;flex-shrink:0}
+.line{gap:14px}
+.detail{display:block;font-size:13px;color:var(--muted);margin-top:5px}
+.tests section p{margin:17px 0 19px}
+#direct{background:#26272b;color:white}
+#disable{margin:6px auto -10px}
+#feedback{background:#fff3d3;padding:14px;border-radius:12px;color:#463717}
+.history{display:flex;flex-direction:column;padding-top:18px}
+.head{border-bottom:1px solid var(--line);padding-bottom:12px}
+#empty{margin:auto;text-align:center;padding:65px 0}
+#empty svg{width:39px;height:39px;stroke-width:1.25;color:#91969c;margin-bottom:12px}
+#empty p{margin-top:6px;font-size:14px}
+ol{padding:0;list-style:none;max-height:461px;overflow:auto}
+li{padding:20px 0;overflow-wrap:anywhere}
+li+li{border-top:1px solid var(--line)}
+.meta{color:var(--muted);font-size:12px;margin-bottom:9px;gap:4px;flex-wrap:wrap}
+.meta span:first-child{color:#4b5059;font-weight:650}
+li p{font-size:14px;margin:5px 0 11px}
+.state{font-size:12px;font-weight:650;background:#f2f2ef;color:#545963;display:inline-block;padding:5px 9px;border-radius:7px}
+.accepted,.stored{color:#146341;background:#e6f5ed}
+.pending{color:#735100;background:#fff3d3}
+.failed,.expired,.stale,.invalid{color:#9c3429;background:#fff0ed}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);padding:17px 22px;max-width:430px;width:calc(100% - 32px);border-radius:16px;background:var(--ink);color:#fff;font-size:15px;line-height:1.45}
+#toast strong{display:block;color:#ffbf27;margin-bottom:3px}
+#login{margin:13vh auto;width:min(420px,100%)}
+#login h1{margin-bottom:24px}
+input{border:1px solid #cccccf;margin:10px 0 16px}
+#pairError,#fatal{color:#9c3429;margin:16px auto}
+@media(max-width:760px){
+ .nav{height:64px}.brand span{font-size:29px}.intro{margin:28px 0 19px;flex-wrap:wrap}
+ .grid{grid-template-columns:minmax(0,1fr);gap:14px}.tests{gap:14px}
+ section,.history{padding:20px}.wrap{width:calc(100% - 30px)}h2{font-size:18px}
+ .tests section p{margin:15px 0}.history{padding-top:12px}.ghost{font-size:13px;min-height:36px}
+ #empty{padding:36px 0}.intro p{font-size:14px}.line{gap:12px}
+}
